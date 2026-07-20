@@ -11,7 +11,7 @@
   outputs = inputs@{ flake-parts, ... }:
     flake-parts.lib.mkFlake { inherit inputs; } {
       imports = [
-        ./hosts/vanilla/nixos.nix
+        ./host/vanilla/nixos.nix
       ];
     };
 }
